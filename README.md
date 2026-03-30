@@ -1,6 +1,7 @@
 # 🚀 TaskFlow Dashboard (Next.js)
 A modern **Task Management Dashboard** built with **Next.js**, featuring authentication, task tracking, filtering, and a clean responsive UI.
 
+
 ## ✨ Features
 * 🔐 Mock Authentication (persisted with Zustand)
 * ✅ Create, Edit, Delete Tasks
@@ -12,6 +13,7 @@ A modern **Task Management Dashboard** built with **Next.js**, featuring authent
 * 💾 Persistent State (localStorage)
 * 🧪 Unit Testing with Jest + React Testing Library
 
+
 ## 🛠 Tech Stack
 * **Next.js (App Router)**
 * **React Hook Form + Yup** (Form validation)
@@ -19,32 +21,36 @@ A modern **Task Management Dashboard** built with **Next.js**, featuring authent
 * **Tailwind CSS + ShadCN UI**
 * **Jest + React Testing Library**
 
-## 📦 Setup Instructions
 
-# 1. Clone repo
-git clone https://github.com/Maneesh0333/taskflow-dashboard-nextjs.git
+## ⚙️ Installation & Setup
 
-# 2. Navigate
-cd taskflow-dashboard-nextjs
+### 1. Clone repo
+- git clone https://github.com/Maneesh0333/taskflow-dashboard-nextjs.git
 
-# 3. Install dependencies
-npm install
+### 2. Navigate
+- cd taskflow-dashboard-nextjs
 
-# 4. Run dev server
-npm run dev
+### 3. Install dependencies
+- npm install
 
-# 5. Run tests
-npm run test
+### 4. Run dev server
+- npm run dev
+
+### 5. Run tests
+- npm run test
 
 App will run at:
 👉 http://localhost:3000
+
 
 ## 🔑 Demo Login
 
 Use the demo credentials:
 
 Email: demo@taskflow.com
+
 Password: 123456
+
 
 ## 📸 Screenshots
 
@@ -90,8 +96,9 @@ Password: 123456
 * Mock login stored in localStorage
 * Zustand persist middleware ensures state survives refresh
 
-## 📂 Folder Structure Explained
 
+## 📂 Folder Structure Explained
+```bash
 app/
   ├── layout.tsx        # Root layout (theme, fonts)
   ├── page.tsx          # Redirect / entry
@@ -117,26 +124,15 @@ test/
   ├── auth/             # Login tests
   ├── components/       # UI tests
   └── store/            # Zustand store tests
-
+```
 
 ## 🧪 Testing
 
 Run tests with:
 npm run test
 
-
 Includes:
 * ✅ Component tests
 * ✅ Store tests
 * ✅ Authentication tests
 
-## 📈 Future Improvements
-
-* 🔗 Backend integration (NestJS / Express)
-* 👤 Real authentication (JWT / OAuth)
-* 📱 Mobile optimizations
-* 🧠 Drag & drop tasks
-* 🔔 Notifications
-
-## ⭐ Show Your Support
-If you like this project, give it a ⭐ on GitHub!
