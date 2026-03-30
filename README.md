@@ -136,3 +136,6 @@ Includes:
 * ✅ Store tests
 * ✅ Authentication tests
 
+## 🎥 Demo
+https://github.com/user-attachments/assets/5660c110-7405-4f41-a2c4-39dc30e0bc63
+
